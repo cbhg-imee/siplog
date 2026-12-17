@@ -1,0 +1,24 @@
+:root {
+  --display: 'Fredoka', 'Baloo 2', system-ui, sans-serif;
+  --font: 'Nunito', 'Plus Jakarta Sans', system-ui, sans-serif;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --r-card: 24px;
+  --ice: #3f8fc2; --ice-soft: #e3f1fa; --flame: #c85f38; --flame-soft: #fdebe3; --danger: #b84a34;
+  /* default = oat + classic */
+  --canvas: #f6f1ea; --card: #fffdf9; --border: #e7ddd0; --ink: #3e3028; --ink-soft: #7b6d61; --shadow-rgb: 92, 70, 50;
+  --accent: #7a543e; --accent-text: #7a543e; --on-accent: #fff; --accent-tint: #efe5d8; --accent-border: #e0d2c0; --cell: #efe5d8;
+  --secondary: #668750; --secondary-tint: #e4eedc; --secondary-text: #4f6c3c;
+}
+[data-base='oat'] { --canvas: #f6f1ea; --card: #fffdf9; --border: #e7ddd0; --ink: #3e3028; --ink-soft: #7b6d61; --shadow-rgb: 92, 70, 50; }
+[data-base='espresso'] { --canvas: #f3ebe2; --card: #fefbf7; --border: #dfd1c2; --ink: #3a2920; --ink-soft: #77634f; --shadow-rgb: 74, 48, 32; }
+[data-base='matcha'] { --canvas: #eff4ec; --card: #fbfef9; --border: #d8e2d1; --ink: #303a2d; --ink-soft: #62705d; --shadow-rgb: 60, 90, 50; }
+[data-accent='classic'] { --accent: #7a543e; --accent-text: #7a543e; --on-accent: #fff; --accent-tint: #efe5d8; --accent-border: #e0d2c0; --cell: #efe5d8; --secondary: #668750; --secondary-tint: #e4eedc; }
+[data-accent='honey'] { --accent: #d89f36; --accent-text: #8a5f10; --on-accent: #4b3715; --accent-tint: #fdf1cf; --accent-border: #f0dba0; --cell: #fdf1cf; --secondary: #668750; --secondary-tint: #e4eedc; }
+[data-accent='terracotta'] { --accent: #c47457; --accent-text: #a4573b; --on-accent: #2e170d; --accent-tint: #f8e4dc; --accent-border: #e5a48a; --cell: #f8e4dc; --secondary: #668750; --secondary-tint: #e4eedc; }
+[data-accent='strawberry-matcha'] { --accent: #dd7f97; --accent-text: #b4476a; --on-accent: #3f1020; --accent-tint: #fce7ed; --accent-border: #f2b9c7; --cell: #fce7ed; --secondary: #668952; --secondary-tint: #e4eedc; }
+[data-accent='lavender-oat'] { --accent: #8c79b5; --accent-text: #6c5a98; --on-accent: #1d1230; --accent-tint: #eee9f8; --accent-border: #d3c9ea; --cell: #e8dfd3; --secondary: #668750; --secondary-tint: #e4eedc; }
+:root {
+  --coffee: var(--accent); --coffee-hover: color-mix(in srgb, var(--accent) 80%, #fff);
+  --matcha: var(--secondary); --matcha-soft: var(--secondary-tint); --muted: var(--cell);
+  --shadow: 0 6px 22px rgba(var(--shadow-rgb), 0.08); --shadow-lg: 0 18px 50px rgba(var(--shadow-rgb), 0.16);
+}
