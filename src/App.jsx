@@ -9,7 +9,7 @@ import SettingsView from './components/SettingsView';
 import AddDrinkModal from './components/AddDrinkModal';
 import AchievementToast from './components/AchievementToast';
 import Mascot from './components/MascotArt';
-import AuthView, { SetupHint } from './components/AuthView';
+import AuthView, { SetupHint, ResetPassword } from './components/AuthView';
 import { useAuth } from './context/AuthContext';
 import { isSupabaseConfigured } from './lib/supabase';
 import * as db from './utils/db';
@@ -159,10 +159,11 @@ function SipLogApp({ user, signOut }) {
 }
 
 export default function App() {
-  const { user, authLoading, signOut } = useAuth();
+  const { user, authLoading, signOut, recovery } = useAuth();
   useEffect(() => { applyTheme(loadTheme()); }, []);
   if (!isSupabaseConfigured) return <SetupHint />;
   if (authLoading) return <Splash text="Warming up your SipLog…" />;
+  if (user && recovery) return <ResetPassword />;
   if (!user) return <AuthView />;
   return <SipLogApp key={user.id} user={user} signOut={signOut} />;
 }
